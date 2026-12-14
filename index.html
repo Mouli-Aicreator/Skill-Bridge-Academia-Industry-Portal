@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillBridge | Academia-Industry Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <span class="mark">SB</span>
+            SkillBridge
+        </div>
+
+        <select id="role">
+            <option value="student">Student View</option>
+            <option value="company">Company View</option>
+            <option value="college">College View</option>
+            <option value="admin">Admin View</option>
+        </select>
+    </header>
+
+    <div class="shell">
+
+        <aside>
+            <button class="nav active" data-page="dashboard">
+                Dashboard
+            </button>
+
+            <button class="nav" data-page="opportunities">
+                Opportunities
+            </button>
+
+            <button class="nav" data-page="applications">
+                Applications
+            </button>
+
+            <button class="nav" data-page="profile">
+                Student Profile
+            </button>
+
+            <button class="nav" data-page="manage">
+                Manage
+            </button>
+        </aside>
+
+        <main>
+
+            <section id="dashboard"></section>
+
+            <section id="opportunities" class="hidden"></section>
+
+            <section id="applications" class="hidden"></section>
+
+            <section id="profile" class="hidden"></section>
+
+            <section id="manage" class="hidden"></section>
+
+            <div class="foot">
+                SkillBridge | SIH26044 |
+                College-level demonstration prototype
+            </div>
+
+        </main>
+
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
